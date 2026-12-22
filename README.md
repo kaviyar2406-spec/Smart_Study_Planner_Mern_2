@@ -1,0 +1,2 @@
+# Smart_Study_Planner_Mern_2
+smart_study_planner using_MERN
